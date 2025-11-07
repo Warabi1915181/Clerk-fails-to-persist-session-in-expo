@@ -8,11 +8,6 @@
     "scheme": "clerk",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
-    "ios": {
-      "supportsTablet": true,
-      "bundleIdentifier": "com.tobycheung.clerk",
-      "appleTeamId": "N4D2BT476X"
-    },
     "android": {
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
